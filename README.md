@@ -1,8 +1,8 @@
-# Security+ SY0-701 study notes, day 1 to day 32
+# Security+ SY0-701 study notes, day 1 to day 33
 
 These are study notes I wrote while learning the material for CompTIA Security+ (SY0-701). They are not proof of proficiency and they are not an exam pass. Each repo stands on its own, so any one of them can be read without the others.
 
-Day 1 was 25 November 2026 and day 32 was 26 December 2026, one repo per day. More days are added to the bottom of the table as the series continues.
+Day 1 was 25 November 2026 and day 33 was 27 December 2026, one repo per day. More days are added to the bottom of the table as the series continues.
 
 | Day | Topic | Repo |
 | --- | --- | --- |
@@ -38,6 +38,7 @@ Day 1 was 25 November 2026 and day 32 was 26 December 2026, one repo per day. Mo
 | 30 | Applied cryptography, what happens in an HTTPS login | [secplus-crypto-in-practice](https://github.com/Rssam0/secplus-crypto-in-practice) |
 | 31 | Physical security controls, layer by layer | [secplus-physical-security](https://github.com/Rssam0/secplus-physical-security) |
 | 32 | Resilience and recovery: backups, DR sites, RTO and RPO | [secplus-resilience-recovery](https://github.com/Rssam0/secplus-resilience-recovery) |
+| 33 | Application attacks: injection, XSS, CSRF, buffer overflow, traversal | [secplus-app-attacks](https://github.com/Rssam0/secplus-app-attacks) |
 
 ## Reading notes
 
