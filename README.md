@@ -1,8 +1,8 @@
-# Security+ SY0-701 study notes, day 1 to day 37
+# Security+ SY0-701 study notes, day 1 to day 38
 
 These are study notes I wrote while learning the material for CompTIA Security+ (SY0-701). They are not proof of proficiency and they are not an exam pass. Each repo stands on its own, so any one of them can be read without the others.
 
-Day 1 was 25 November 2026 and day 37 was 31 December 2026, one repo per day. More days are added to the bottom of the table as the series continues.
+Day 1 was 25 November 2026 and day 38 was 1 January 2027, one repo per day. More days are added to the bottom of the table as the series continues.
 
 | Day | Topic | Repo |
 | --- | --- | --- |
@@ -43,6 +43,7 @@ Day 1 was 25 November 2026 and day 37 was 31 December 2026, one repo per day. Mo
 | 35 | Third-party and supply chain risk, from due diligence to offboarding | [secplus-third-party-risk](https://github.com/Rssam0/secplus-third-party-risk) |
 | 36 | ICS, SCADA, embedded and IoT security | [secplus-ot-iot-security](https://github.com/Rssam0/secplus-ot-iot-security) |
 | 37 | Automation, orchestration and mobile device management | [secplus-automation-mobile](https://github.com/Rssam0/secplus-automation-mobile) |
+| 38 | Audits, security awareness and privacy | [secplus-audit-awareness](https://github.com/Rssam0/secplus-audit-awareness) |
 
 ## Reading notes
 
