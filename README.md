@@ -1,8 +1,8 @@
-# Security+ SY0-701 study notes, day 1 to day 38
+# Security+ SY0-701 study notes, day 1 to day 39
 
 These are study notes I wrote while learning the material for CompTIA Security+ (SY0-701). They are not proof of proficiency and they are not an exam pass. Each repo stands on its own, so any one of them can be read without the others.
 
-Day 1 was 25 November 2026 and day 38 was 1 January 2027, one repo per day. More days are added to the bottom of the table as the series continues.
+Day 1 was 25 November 2026 and day 39 was 2 January 2027, one repo per day. The series ends at day 39 and no further days are added.
 
 | Day | Topic | Repo |
 | --- | --- | --- |
@@ -44,6 +44,7 @@ Day 1 was 25 November 2026 and day 38 was 1 January 2027, one repo per day. More
 | 36 | ICS, SCADA, embedded and IoT security | [secplus-ot-iot-security](https://github.com/Rssam0/secplus-ot-iot-security) |
 | 37 | Automation, orchestration and mobile device management | [secplus-automation-mobile](https://github.com/Rssam0/secplus-automation-mobile) |
 | 38 | Audits, security awareness and privacy | [secplus-audit-awareness](https://github.com/Rssam0/secplus-audit-awareness) |
+| 39 | Five-domain review, closing the series | [secplus-exam-review](https://github.com/Rssam0/secplus-exam-review) |
 
 ## Reading notes
 
